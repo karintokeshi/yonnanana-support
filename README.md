@@ -6,5 +6,6 @@
 | アプリ | フォルダ | 元のファイル |
 | --- | --- | --- |
 | おせわメモリー | `osewa-memory/` | `karintokeshi/pet-techo` の `public/support.html`・`public/privacy.html` |
+| もじおこし | `mojiokoshi/` | `karintokeshi/mojiokoshi` の `src/pages/PrivacyPage.tsx`（データの取り扱い）。サポートはこのフォルダが元 |
 
 アプリの中の文面を変えたら、ここにも同じものを写します。
