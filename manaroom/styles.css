@@ -1,0 +1,65 @@
+/* よんななな。サイト共通（まなるーむの「くっきり」配色に合わせる：DESIGN.md） */
+:root {
+  --bg: #faf8f5;
+  --card: #ffffff;
+  --text: #1a1824;
+  --sub: #3f3b4c;
+  --accent: #5b3e8e;
+  --lavender: #eee6fa;
+  --line: #e8e3ed;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16141c;
+    --card: #211e2a;
+    --text: #f3f0f8;
+    --sub: #c9c3d6;
+    --accent: #c4a9f0;
+    --lavender: #2e2840;
+    --line: #3a3448;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+header.site { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+header.site a.brand { color: var(--text); font-weight: 700; text-decoration: none; font-size: 18px; }
+nav.sub { font-size: 14px; }
+nav.sub a { margin-left: 12px; }
+a { color: var(--accent); }
+h1 { font-size: 26px; line-height: 1.4; margin: 24px 0 4px; }
+h2 { font-size: 19px; line-height: 1.5; margin: 36px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 20px 0 4px; }
+p, ul, ol, table { margin: 8px 0 12px; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 4px 0; }
+.lead { color: var(--sub); }
+.meta { color: var(--sub); font-size: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 16px 0; }
+.note { background: var(--lavender); border-radius: 12px; padding: 12px 16px; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--lavender); font-weight: 600; }
+details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 16px; margin: 10px 0; }
+summary { cursor: pointer; font-weight: 600; padding: 10px 0; min-height: 44px; }
+details[open] summary { border-bottom: 1px solid var(--line); margin-bottom: 8px; }
+.button {
+  display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700;
+  border-radius: 999px; padding: 12px 22px; min-height: 44px;
+}
+@media (prefers-color-scheme: dark) { .button { color: #16141c; } }
+footer.site { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: 14px; }
+footer.site a { margin-right: 14px; }
+.apps { list-style: none; padding: 0; }
+.apps li { margin: 12px 0; }
+.card > h3:first-child { margin-top: 0; }
