@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4XM2B9DFBR.jp.yonnanana.blight"],
+        "components": [
+          { "/": "/manaroom/f/*", "#": "*", "comment": "まなるーむ ともだちのQR（コードは # の後ろ）" }
+        ]
+      }
+    ]
+  }
+}
