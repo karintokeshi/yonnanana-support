@@ -186,6 +186,20 @@
   .about-taro img{width:100%;height:auto;}
   .about-taro figcaption{text-align:center;color:var(--ink-soft);font-size:.85rem;font-weight:700;padding:6px 0 10px;}
 
+  /* ---------- sns links ---------- */
+  .sns-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
+  .sns-btn{
+    display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);text-decoration:none;
+    padding:12px 24px;border-radius:999px;font-weight:800;font-size:.95rem;min-height:48px;
+    border:2px solid var(--line);box-shadow:var(--hard);
+    transition:transform .2s,box-shadow .2s,border-color .2s,color .2s;
+  }
+  .sns-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:var(--brand);color:var(--brand);}
+  .sns-btn .note-mark{
+    display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;
+    background:#000;color:#fff;font-size:.72rem;font-weight:800;line-height:1;flex:none;letter-spacing:.02em;
+  }
+
   /* ---------- app cards ---------- */
   .app-group-head{
     font-family:"DotGothic16","M PLUS Rounded 1c",sans-serif;font-weight:400;
@@ -453,6 +467,16 @@
           <img class="px-img" src="assets/taro-px-wave.png" alt="手を振るタロ" />
           <figcaption>タロ</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- SNS -->
+    <section class="block" id="sns">
+      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg>SNS<svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>タロラボのSNSとnoteです</p></div>
+      <div class="sns-row reveal">
+        <a class="sns-btn" href="https://x.com/thalolab_taro" target="_blank" rel="noopener">X</a>
+        <a class="sns-btn" href="https://www.tiktok.com/@thalolab" target="_blank" rel="noopener">TikTok</a>
+        <a class="sns-btn" href="https://note.com/talolab" target="_blank" rel="noopener"><span class="note-mark" aria-hidden="true">note</span>note</a>
       </div>
     </section>
 
@@ -738,6 +762,7 @@
           <summary>購入したPremiumが反映されません</summary>
           <div class="faq-body">アプリ内の「購入を復元」ボタンをお試しください。それでも反映されない場合は、購入時のApple IDをご確認のうえ、サポートまでご連絡ください。</div>
         </details>
+      </div>
       </div>
       </div>
       </div>
