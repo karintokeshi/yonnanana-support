@@ -56,6 +56,9 @@
   .wrap{max-width:960px;margin:0 auto;padding:0 20px;position:relative;}
   .px-img{image-rendering:pixelated;}
   .font-px{font-family:"DotGothic16","M PLUS Rounded 1c",sans-serif;font-weight:400;}
+  /* phrase unit: never breaks mid-phrase; wrapping happens between .nb spans */
+  .nb{white-space:nowrap;}
+  .faq-q{flex:1 1 auto;min-width:0;}
 
   /* ---------- pixel deco ---------- */
   .px-star{width:20px;height:20px;flex:none;}
@@ -363,6 +366,11 @@
   @media (max-width:640px){
     .app-grid{grid-template-columns:1fr;}
     .hero{padding-top:40px;}
+    .hero .sub{font-size:.93rem;}
+    .sec-head h2{font-size:1.55rem;}
+    .about-text p{font-size:.95rem;}
+    .about-text .about-lead{font-size:1.02rem;}
+    .legal h2{font-size:1.35rem;}
     .hero-castle{width:104px;top:60px;left:40px;}
     .hero-moon{width:34px;left:auto;right:8%;top:120px;}
     .hero-fly{width:172px;margin:10px auto 0;}
@@ -460,8 +468,8 @@
           </h1>
           <img class="hero-fly px-img" src="assets/taro-px-fly.png" alt="空を飛ぶタロ" />
         </div>
-        <p class="tagline">スマホのアプリとゲームを作っています。</p>
-        <p class="sub">毎日のちいさな『あると便利』と、ちょっとした遊びを、<br />かわいくて使いやすい形にしています。</p>
+        <p class="tagline"><span class="nb">スマホのアプリとゲームを</span><span class="nb">作っています。</span></p>
+        <p class="sub"><span class="nb">毎日のちいさな『あると便利』と、</span><span class="nb">ちょっとした遊びを、</span><span class="nb">かわいくて使いやすい形にしています。</span></p>
         <div class="hero-badges">
           <button class="btn-primary" data-nav="apps">アプリを見る ↓</button>
           <button class="btn-ghost" data-nav="support">サポート・お問い合わせ</button>
@@ -472,12 +480,12 @@
 
     <!-- ABOUT -->
     <section class="block" id="about">
-      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg>タロラボについて<svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>Thalolab（タロラボ）のこと</p></div>
+      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg><span class="nb">タロラボについて</span><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>Thalolab（タロラボ）のこと</p></div>
       <div class="about-card reveal">
         <div class="about-text">
-          <p class="about-lead">Thalolab（タロラボ）は、スマホアプリを作っているチームです。</p>
-          <p>毎日のちいさな「あると便利」を、かわいくて使いやすいアプリにしています。</p>
-          <div class="about-mascot"><strong>マスコット：タロ</strong><br />白い子ドラゴンの男の子。おでこの金の星が目印です。</div>
+          <p class="about-lead"><span class="nb">Thalolab（タロラボ）は、</span><span class="nb">スマホアプリを作っている</span><span class="nb">チームです。</span></p>
+          <p><span class="nb">毎日のちいさな</span><span class="nb">「あると便利」を、</span><span class="nb">かわいくて</span><span class="nb">使いやすいアプリにしています。</span></p>
+          <div class="about-mascot"><strong>マスコット：タロ</strong><br /><span class="nb">白い子ドラゴンの男の子。</span><span class="nb">おでこの金の星が目印です。</span></div>
         </div>
         <figure class="about-taro">
           <img class="px-img" src="assets/taro-px-wave.png" alt="手を振るタロ" />
@@ -488,7 +496,7 @@
 
     <!-- SNS -->
     <section class="block" id="sns">
-      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg>SNS<svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>タロラボ公式とメンバーのSNSです</p></div>
+      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg><span class="nb">SNS</span><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>タロラボ公式とメンバーのSNSです</p></div>
       <div class="sns-group reveal">
         <h3 class="sns-group-head">タロラボ公式</h3>
         <div class="sns-row">
@@ -510,7 +518,7 @@
 
     <!-- APPS -->
     <section class="block" id="apps">
-      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg>アプリ<svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>公開中のアプリと、もうすぐ公開のアプリたちです</p></div>
+      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg><span class="nb">アプリ</span><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p><span class="nb">公開中のアプリと、</span><span class="nb">もうすぐ公開のアプリたちです</span></p></div>
 <h3 class="app-group-head reveal">公開中</h3>
       <div class="app-grid">
         <!-- ぽちっとQR -->
@@ -518,9 +526,9 @@
           <div class="app-head"><img class="app-icon-img" src="assets/icons/pochitto-qr.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ぽちっとQR <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">写真も動画も、QRコードひとつに。画像・動画・URL・Wi-Fiなど、割となんでもQRコードにできるアプリです。</p>
           <ul class="app-points points-orange">
-            <li>写真・動画・URL・文字・連絡先・Wi-Fi をQRに</li>
-            <li>色やロゴで、QRのデザインをかわいくカスタマイズ</li>
-            <li>読み取り回数の確認や、まとめて作成も</li>
+            <li><span class="nb">写真・動画・</span><span class="nb">URL・文字・連絡先・</span><span class="nb">Wi-Fi をQRに</span></li>
+            <li><span class="nb">色やロゴで、</span><span class="nb">QRのデザインを</span><span class="nb">かわいく</span><span class="nb">カスタマイズ</span></li>
+            <li><span class="nb">読み取り回数の確認や、</span><span class="nb">まとめて作成も</span></li>
           </ul>
           <div class="app-actions">
             <a class="store-btn" href="https://apps.apple.com/jp/app/id6843223983" target="_blank" rel="noopener">
@@ -549,7 +557,7 @@
           <p class="app-desc">切り抜き・スタンプ画像作成。写真を切り抜いて、文字や縁取りでスタンプ画像を作れるアプリです。</p>
           <ul class="app-points points-pink">
             <li>縁取り・文字ごとの色</li>
-            <li>アーチ／円形の文字、影やぼかし</li>
+            <li><span class="nb">アーチ／円形の文字、</span><span class="nb">影やぼかし</span></li>
             <li>Premium 月額300円</li>
           </ul>
           <div class="app-actions">
@@ -566,7 +574,7 @@
           <div class="app-head"><img class="app-icon-img" src="assets/icons/mojiokoshi.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">もじおこし <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">文字起こしアプリ。録音しながらその場で文字にでき、音声は端末の中で処理して外に送りません。</p>
           <ul class="app-points points-blue">
-            <li>録音しながら、その場で文字起こし</li>
+            <li><span class="nb">録音しながら、</span><span class="nb">その場で</span><span class="nb">文字起こし</span></li>
             <li>録音の一時停止と再開ができる</li>
             <li>音声・文字は端末内処理で外に送らない</li>
           </ul>
@@ -588,8 +596,8 @@
           <div class="app-head"><img class="app-icon-img" src="assets/icons/pet-techo.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ペット手帳 <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">毎日のお世話を記録して、あとから振り返れるようにするアプリです。大切な日々の記録を、思い出として残せます。</p>
           <ul class="app-points points-purple">
-            <li>お世話の記録をかんたんに残せる</li>
-            <li>サポート・プライバシーポリシーはこのサイトにも掲載</li>
+            <li><span class="nb">お世話の記録を</span><span class="nb">かんたんに残せる</span></li>
+            <li><span class="nb">サポート・</span><span class="nb">プライバシーポリシーは</span><span class="nb">このサイトにも掲載</span></li>
           </ul>
           <div class="app-actions">
             <a class="store-btn" href="https://apps.apple.com/jp/app/id6845976128" target="_blank" rel="noopener">
@@ -609,8 +617,8 @@
           <div class="app-head"><img class="app-icon-img" src="assets/icons/peta-pack.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ぺたパック <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">作ったスタンプ画像をセットにまとめて、申請用のサイズにそろえてZIPで保存。スタンプ作りの整理がこれひとつで。</p>
           <ul class="app-points points-green">
-            <li>画像をまとめて取り込み、フォルダで管理</li>
-            <li>スタンプ370×320・絵文字180×180など、申請用のサイズに自動でそろう</li>
+            <li><span class="nb">画像をまとめて取り込み、</span><span class="nb">フォルダで管理</span></li>
+            <li><span class="nb">スタンプ370×320・</span><span class="nb">絵文字180×180など、</span><span class="nb">申請用のサイズに</span><span class="nb">自動でそろう</span></li>
             <li>申請用のZIPを作って保存</li>
             <li>Premium 月額300円</li>
           </ul>
@@ -628,8 +636,8 @@
           <div class="app-head"><img class="app-icon-img" src="assets/icons/okusuri.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">おくすり帳 <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">体調・服薬ログ。お薬、通院、睡眠、1日の流れや体調を、まとめて記録できるアプリです。</p>
           <ul class="app-points points-green">
-            <li>服薬・通院・睡眠・体調をひとつに記録</li>
-            <li>毎日の体調の変化を振り返りやすく</li>
+            <li><span class="nb">服薬・通院・睡眠・体調を</span><span class="nb">ひとつに記録</span></li>
+            <li><span class="nb">毎日の体調の変化を</span><span class="nb">振り返りやすく</span></li>
           </ul>
           <div class="app-actions">
             <a class="store-btn" href="https://apps.apple.com/jp/app/id6844424818" target="_blank" rel="noopener">
@@ -649,9 +657,9 @@
           <div class="app-head"><img class="app-icon-img" src="assets/icons/honbiyori.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ほんびより <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">読んだ本の背表紙が本棚に並ぶ、読書記録アプリです。今読んでいる本は表紙を見せて並べられます。</p>
           <ul class="app-points points-orange">
-            <li>本の背表紙が並ぶ本棚で、読んだ本をコレクション</li>
+            <li><span class="nb">本の背表紙が並ぶ本棚で、</span><span class="nb">読んだ本を</span><span class="nb">コレクション</span></li>
             <li>読んだ日・評価・きもち記録・心に残った一文を記録</li>
-            <li>Premium 月額350円・年額3,500円</li>
+            <li><span class="nb">Premium 月額350円・</span><span class="nb">年額3,500円</span></li>
           </ul>
           <div class="app-actions">
             <a class="store-btn" href="https://apps.apple.com/jp/app/id6851174148" target="_blank" rel="noopener">
@@ -670,7 +678,7 @@
           <div class="app-head"><img class="app-icon-img" src="assets/icons/hibi-share.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ひびシェア <span style="font-size:.82rem;color:var(--ink-soft);font-weight:700;">カレンダー</span> <span class="badge badge-soon">近日公開</span></h3></div>
           <p class="app-desc">カレンダーを中心に、日記・ごはん・買い物・シフト・習慣まで一緒に記録できるアプリです。入り口はシンプルなカレンダーとして使えます。</p>
           <ul class="app-points points-blue">
-            <li>年・月・週・日表示、繰り返し予定、通知、検索、祝日</li>
+            <li><span class="nb">年・月・週・日表示、</span><span class="nb">繰り返し予定、</span><span class="nb">通知、検索、祝日</span></li>
             <li>タスクの自動配置、習慣、日記などの記録もまとめて</li>
           </ul>
           <div class="app-actions">
@@ -702,11 +710,11 @@
 
     <!-- SUPPORT -->
     <section class="block" id="support">
-      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg>サポート<svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>アプリについてのお問い合わせはこちらから</p></div>
+      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg><span class="nb">サポート</span><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p><span class="nb">アプリについての</span><span class="nb">お問い合わせはこちらから</span></p></div>
       <div class="support-wrap reveal">
         <div class="support-taro-row" aria-hidden="true"><img class="support-taro px-img" src="assets/taro-px-laugh.png" alt="" /></div>
 <div class="support-card reveal">
-        <p style="margin:0;color:var(--ink-soft);">不具合のご報告、ご質問、ご要望は<br />下記のメールアドレスまでお気軽にどうぞ。</p>
+        <p style="margin:0;color:var(--ink-soft);"><span class="nb">不具合のご報告、</span><span class="nb">ご質問、ご要望は</span><span class="nb">下記のメールアドレスまで</span><span class="nb">お気軽にどうぞ。</span></p>
         <div class="mail-box">
           <span class="mail-addr">support@yonnanana.com</span>
           <a class="mail-btn mail-send" href="mailto:support@yonnanana.com">メールを送る</a>
@@ -720,17 +728,20 @@
         </ul>
 
         <details class="faq">
-          <summary>記録したデータはどこに保存されますか？</summary>
+          <summary><span class="faq-q"><span class="nb">記録したデータは</span><span class="nb">どこに</span><span class="nb">保存されますか？</span></span></summary>
           <div class="faq-body">アプリごとに異なりますが、記録データは原則としてお使いの端末内（および、アプリが対応している場合はご自身のiCloud等）に保存されます。詳しくはプライバシーポリシーをご確認ください。</div>
         </details>
         <details class="faq">
-          <summary>機種変更のときはどうすればいいですか？</summary>
+          <summary><span class="faq-q"><span class="nb">機種変更のときは</span><span class="nb">どうすれば</span><span class="nb">いいですか？</span></span></summary>
           <div class="faq-body">アプリ内のバックアップ・書き出し機能や、端末のバックアップ機能をご利用ください。うまくいかない場合は、機種変更の前後にサポートまでご連絡ください。</div>
         </details>
         <details class="faq">
-          <summary>購入したPremiumが反映されません</summary>
+          <summary><span class="faq-q"><span class="nb">購入したPremiumが</span><span class="nb">反映されません</span></span></summary>
           <div class="faq-body">アプリ内の「購入を復元」ボタンをお試しください。それでも反映されない場合は、購入時のApple IDをご確認のうえ、サポートまでご連絡ください。</div>
         </details>
+      </div>
+      </div>
+      </div>
       </div>
       </div>
       </div>
@@ -767,7 +778,7 @@
 <div class="view" id="view-privacy">
   <div class="wrap">
 <article class="legal">
-      <h2>プライバシーポリシー <img class="op-logo" src="assets/logo-mark.png" alt="Thalolab" /></h2>
+      <h2><span class="nb">プライバシーポリシー</span> <img class="op-logo" src="assets/logo-mark.png" alt="Thalolab" /></h2>
       <p class="updated">最終更新日：2026年12月30日</p>
       <p>Thalolab（タロラボ）（以下「当方」といいます）は、当方が提供するスマートフォンアプリ（ぽちっとQR、ぺたラボ、ぺたパック、おくすり帳、ペット手帳、ひびシェア、まなるーむ、もじおこし、ほんびより。以下総称して「本アプリ」といいます）における、ユーザーの情報の取り扱いについて、以下のとおりプライバシーポリシーを定めます。</p>
 
@@ -819,7 +830,7 @@
 <div class="view" id="view-terms">
   <div class="wrap">
 <article class="legal">
-      <h2>利用規約 <img class="op-logo" src="assets/logo-mark.png" alt="Thalolab" /></h2>
+      <h2><span class="nb">利用規約</span> <img class="op-logo" src="assets/logo-mark.png" alt="Thalolab" /></h2>
       <p class="updated">最終更新日：2026年12月30日</p>
       <p>この利用規約（以下「本規約」といいます）は、Thalolab（タロラボ）（以下「当方」といいます）が提供するスマートフォンアプリ（ぽちっとQR、ぺたラボ、ぺたパック、おくすり帳、ペット手帳、ひびシェア、まなるーむ、もじおこし、ほんびより。以下総称して「本アプリ」といいます）の利用条件を定めるものです。ユーザーの皆さまには、本規約に同意のうえで本アプリをご利用いただきます。</p>
 
