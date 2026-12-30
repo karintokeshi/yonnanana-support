@@ -199,6 +199,15 @@
     display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;
     background:#000;color:#fff;font-size:.72rem;font-weight:800;line-height:1;flex:none;letter-spacing:.02em;
   }
+  .sns-group{position:relative;z-index:1;}
+  .sns-group + .sns-group{margin-top:24px;}
+  .sns-group-head{
+    font-family:"DotGothic16","M PLUS Rounded 1c",sans-serif;font-weight:400;
+    font-size:1.05rem;text-align:center;margin:0 0 12px;letter-spacing:.05em;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+  }
+  .sns-group-head::before,.sns-group-head::after{content:"";width:9px;height:9px;background:var(--brand);transform:rotate(45deg);flex:none;}
+  .sns-group-head::after{background:var(--gold-deep);}
 
   /* ---------- app cards ---------- */
   .app-group-head{
@@ -472,11 +481,23 @@
 
     <!-- SNS -->
     <section class="block" id="sns">
-      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg>SNS<svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>タロラボのSNSとnoteです</p></div>
-      <div class="sns-row reveal">
-        <a class="sns-btn" href="https://x.com/thalolab_taro" target="_blank" rel="noopener">X</a>
-        <a class="sns-btn" href="https://www.tiktok.com/@thalolab" target="_blank" rel="noopener">TikTok</a>
-        <a class="sns-btn" href="https://note.com/talolab" target="_blank" rel="noopener"><span class="note-mark" aria-hidden="true">note</span>note</a>
+      <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg>SNS<svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>タロラボ公式とメンバーのSNSです</p></div>
+      <div class="sns-group reveal">
+        <h3 class="sns-group-head">タロラボ公式</h3>
+        <div class="sns-row">
+          <a class="sns-btn" href="https://x.com/thalolab_taro" target="_blank" rel="noopener">X（タロちゃん）</a>
+          <a class="sns-btn" href="https://www.tiktok.com/@thalolab" target="_blank" rel="noopener">TikTok（タロラボ）</a>
+          <a class="sns-btn" href="https://www.threads.net/@thalolab_taro" target="_blank" rel="noopener">Threads（タロラボ）</a>
+          <a class="sns-btn" href="https://note.com/talolab" target="_blank" rel="noopener"><span class="note-mark" aria-hidden="true">note</span>note（Thalolab）</a>
+        </div>
+      </div>
+      <div class="sns-group reveal">
+        <h3 class="sns-group-head">メンバー</h3>
+        <div class="sns-row">
+          <a class="sns-btn" href="https://x.com/yonnanana1127" target="_blank" rel="noopener">X（かりん）</a>
+          <a class="sns-btn" href="https://x.com/sora_lab_" target="_blank" rel="noopener">X（そら）</a>
+          <a class="sns-btn" href="https://x.com/hokunu_chan" target="_blank" rel="noopener">X（ほくぬ）</a>
+        </div>
       </div>
     </section>
 
@@ -762,6 +783,7 @@
           <summary>購入したPremiumが反映されません</summary>
           <div class="faq-body">アプリ内の「購入を復元」ボタンをお試しください。それでも反映されない場合は、購入時のApple IDをご確認のうえ、サポートまでご連絡ください。</div>
         </details>
+      </div>
       </div>
       </div>
       </div>
