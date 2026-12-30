@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<meta name="description" content="Thalolab（タロラボ）の公式サイト。スマホのアプリを作っています。ぽちっとQR・ぺたラボ・ぺたパック・もじおこし・おせわメモリー・おくすり帳・ほんびより公開中、yonnana days・まなるーむ近日公開。" />
+<meta name="description" content="Thalolab（タロラボ）の公式サイト。スマホのアプリを作っています。ぽちっとQR・ぺたラボ・ぺたパック・もじおこし・ペット手帳・おくすり帳・ほんびより公開中、ひびシェア・まなるーむ近日公開。" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='%233F6BFF'/><path d='M10 3h4v6h6v4h-6v8h-4v-8H4V9h6z' fill='%23FFD65C'/></svg>" />
 <title>Thalolab 公式サイト</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -195,10 +195,12 @@
     transition:transform .2s,box-shadow .2s,border-color .2s,color .2s;
   }
   .sns-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:var(--brand);color:var(--brand);}
+  .sns-btn .sns-ico{width:16px;height:16px;flex:none;display:block;}
   .sns-btn .note-mark{
     display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;
     background:#000;color:#fff;font-size:.72rem;font-weight:800;line-height:1;flex:none;letter-spacing:.02em;
   }
+  .sns-btn .note-mark svg{display:block;}
   .sns-group{position:relative;z-index:1;}
   .sns-group + .sns-group{margin-top:24px;}
   .sns-group-head{
@@ -485,18 +487,18 @@
       <div class="sns-group reveal">
         <h3 class="sns-group-head">タロラボ公式</h3>
         <div class="sns-row">
-          <a class="sns-btn" href="https://x.com/thalolab_taro" target="_blank" rel="noopener">X（タロちゃん）</a>
-          <a class="sns-btn" href="https://www.tiktok.com/@thalolab" target="_blank" rel="noopener">TikTok（タロラボ）</a>
-          <a class="sns-btn" href="https://www.threads.net/@thalolab_taro" target="_blank" rel="noopener">Threads（タロラボ）</a>
-          <a class="sns-btn" href="https://note.com/talolab" target="_blank" rel="noopener"><span class="note-mark" aria-hidden="true">note</span>note（Thalolab）</a>
+          <a class="sns-btn" href="https://x.com/thalolab_taro" target="_blank" rel="noopener"><svg class="sns-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>X（タロちゃん）</a>
+          <a class="sns-btn" href="https://www.tiktok.com/@thalolab" target="_blank" rel="noopener"><svg class="sns-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>TikTok（タロラボ）</a>
+          <a class="sns-btn" href="https://www.threads.net/@thalolab_taro" target="_blank" rel="noopener"><svg class="sns-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="3.1"/><path d="M15.1 11.6v1.8c0 1.1.9 2 2 2 1.4 0 2.4-1.1 2.4-2.7"/></svg>Threads（タロラボ）</a>
+          <a class="sns-btn" href="https://note.com/talolab" target="_blank" rel="noopener"><span class="note-mark" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="#fff"><path d="M5 20.5v-15h3.4v2.2c.9-1.5 2.5-2.4 4.4-2.4 3.1 0 5.2 2.2 5.2 5.7v9.5h-3.6v-8.7c0-2-.9-3.1-2.6-3.1-1.9 0-3.2 1.3-3.2 3.4v8.4H5z"/></svg></span>note（Thalolab）</a>
         </div>
       </div>
       <div class="sns-group reveal">
         <h3 class="sns-group-head">メンバー</h3>
         <div class="sns-row">
-          <a class="sns-btn" href="https://x.com/yonnanana1127" target="_blank" rel="noopener">X（かりん）</a>
-          <a class="sns-btn" href="https://x.com/sora_lab_" target="_blank" rel="noopener">X（そら）</a>
-          <a class="sns-btn" href="https://x.com/hokunu_chan" target="_blank" rel="noopener">X（ほくぬ）</a>
+          <a class="sns-btn" href="https://x.com/yonnanana1127" target="_blank" rel="noopener"><svg class="sns-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>X（かりん）</a>
+          <a class="sns-btn" href="https://x.com/sora_lab_" target="_blank" rel="noopener"><svg class="sns-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>X（そら）</a>
+          <a class="sns-btn" href="https://x.com/hokunu_chan" target="_blank" rel="noopener"><svg class="sns-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>X（ほくぬ）</a>
         </div>
       </div>
     </section>
@@ -594,12 +596,12 @@
           </div>
         </article>
 
-        <!-- おせわメモリー -->
+        <!-- ペット手帳 -->
         <article class="app-card reveal">
           <div class="app-icon small icon-purple" aria-hidden="true">
             <svg viewBox="0 0 48 48" fill="#957bb5"><path d="M24 40S7 29.6 7 17.9C7 11.7 11.6 8 16.7 8c3 0 5.8 1.6 7.3 4 1.5-2.4 4.3-4 7.3-4C36.4 8 41 11.7 41 17.9 41 29.6 24 40 24 40Z"/></svg>
           </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">おせわメモリー <span class="badge badge-live">公開中</span></h3>
+          <h3 class="app-name app-name-sm" style="margin-top:14px;">ペット手帳 <span class="badge badge-live">公開中</span></h3>
           <p class="app-desc">毎日のお世話を記録して、あとから振り返れるようにするアプリです。大切な日々の記録を、思い出として残せます。</p>
           <ul class="app-points points-purple">
             <li>お世話の記録をかんたんに残せる</li>
@@ -610,7 +612,7 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.05 12.54c-.03-2.89 2.36-4.27 2.47-4.34-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.5.96 1.39 2.1 2.94 3.6 2.88 1.45-.06 2-.93 3.74-.93s2.24.93 3.77.9c1.56-.02 2.55-1.41 3.5-2.8 1.1-1.61 1.56-3.17 1.58-3.25-.03-.02-3.04-1.17-3.07-4.66ZM14.16 4.06c.8-.97 1.34-2.31 1.19-3.65-1.15.05-2.55.77-3.38 1.73-.74.86-1.39 2.23-1.22 3.55 1.29.1 2.6-.65 3.41-1.63Z"/></svg>
               <span><small>Download on the</small><span class="store-name">App Store</span></span>
             </a>
-            <a class="note-btn" href="https://note.com/talolab/n/n6ea40d0eacdd" target="_blank" rel="noopener" aria-label="おせわメモリーの詳しいアプリ説明をnoteで読む：ペットのお世話を、家族みんなで記録。「おせわメモリー」のご紹介">
+            <a class="note-btn" href="https://note.com/talolab/n/n6ea40d0eacdd" target="_blank" rel="noopener" aria-label="ペット手帳の詳しいアプリ説明をnoteで読む：ペットのお世話を、家族みんなで記録。「ペット手帳」のご紹介">
               <span class="note-mark" aria-hidden="true">note</span>
               <span>詳しいアプリ説明（note）→</span>
             </a>
@@ -702,7 +704,7 @@
 
       <h3 class="app-group-head soon reveal">近日公開</h3>
       <div class="app-grid">
-        <!-- yonnadays -->
+        <!-- ひびシェア -->
         <article class="app-card reveal">
           <div class="app-icon small icon-blue" aria-hidden="true">
             <svg viewBox="0 0 48 48" fill="none" stroke="#6883a7" stroke-width="3.4" stroke-linecap="round">
@@ -712,14 +714,14 @@
               <circle cx="16" cy="34" r="1.8" fill="#6883a7"/><circle cx="24" cy="34" r="1.8" fill="#6883a7"/>
             </svg>
           </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">yonnana days <span style="font-size:.82rem;color:var(--ink-soft);font-weight:700;">カレンダー</span> <span class="badge badge-soon">近日公開</span></h3>
+          <h3 class="app-name app-name-sm" style="margin-top:14px;">ひびシェア <span style="font-size:.82rem;color:var(--ink-soft);font-weight:700;">カレンダー</span> <span class="badge badge-soon">近日公開</span></h3>
           <p class="app-desc">カレンダーを中心に、日記・ごはん・買い物・シフト・習慣まで一緒に記録できるアプリです。入り口はシンプルなカレンダーとして使えます。</p>
           <ul class="app-points points-blue">
             <li>年・月・週・日表示、繰り返し予定、通知、検索、祝日</li>
             <li>タスクの自動配置、習慣、日記などの記録もまとめて</li>
           </ul>
           <div class="app-actions">
-            <a class="note-btn" href="https://note.com/talolab/n/n3ba973ff9842" target="_blank" rel="noopener" aria-label="yonnana daysの詳しいアプリ説明をnoteで読む：予定もタスクも習慣も、ぜんぶひとつの手帳に。カレンダーアプリ「yonnadays」のご紹介">
+            <a class="note-btn" href="https://note.com/talolab/n/n3ba973ff9842" target="_blank" rel="noopener" aria-label="ひびシェアの詳しいアプリ説明をnoteで読む：予定もタスクも習慣も、ぜんぶひとつの手帳に。カレンダーアプリ「ひびシェア」のご紹介">
               <span class="note-mark" aria-hidden="true">note</span>
               <span>詳しいアプリ説明（note）→</span>
             </a>
@@ -783,6 +785,8 @@
           <summary>購入したPremiumが反映されません</summary>
           <div class="faq-body">アプリ内の「購入を復元」ボタンをお試しください。それでも反映されない場合は、購入時のApple IDをご確認のうえ、サポートまでご連絡ください。</div>
         </details>
+      </div>
+      </div>
       </div>
       </div>
       </div>
