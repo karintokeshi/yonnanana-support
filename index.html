@@ -261,8 +261,12 @@
     border:3px solid var(--card-line);border-radius:30px;box-shadow:var(--hard),var(--shadow);padding:34px 28px;text-align:center;
     position:relative;
   }
+  .support-taro-row{
+    display:flex;justify-content:flex-end;align-items:flex-end;
+    padding:0 30px;margin-bottom:-16px;position:relative;z-index:2;pointer-events:none;
+  }
   .support-taro{
-    position:absolute;top:-64px;right:22px;width:128px;height:auto;z-index:2;
+    width:118px;height:auto;
     filter:drop-shadow(0 8px 10px rgba(29,58,150,.16));
   }
   .mail-box{display:flex;gap:10px;justify-content:center;align-items:stretch;flex-wrap:wrap;margin-top:16px;}
@@ -300,7 +304,7 @@
   .legal h3.purple{border-color:var(--purple);}
   .legal p,.legal li{font-size:.94rem;color:#5d4a3e;}
   .legal ul{padding-left:1.3em;margin:6px 0;}
-  .legal .op-logo{width:170px;height:auto;display:inline-block;vertical-align:middle;}
+  .legal .op-logo{width:76px;height:auto;display:inline-block;vertical-align:middle;}
   .back-btn{
     display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--line);color:var(--ink);
     font:inherit;font-weight:800;cursor:pointer;border-radius:999px;padding:10px 20px;min-height:48px;margin-top:22px;
@@ -335,7 +339,8 @@
     .hero-stage{flex-wrap:wrap;}
     .legal{padding:28px 20px;}
     .about-card{grid-template-columns:1fr;padding:24px 20px;}
-    .support-taro{width:96px;top:-46px;right:8px;}
+    .support-taro{width:92px;}
+    .support-taro-row{padding:0 14px;margin-bottom:-12px;}
     .hc2,.hc5{display:none;}
   }
   @media (prefers-reduced-motion: reduce){
@@ -425,8 +430,8 @@
           </h1>
           <img class="hero-fly px-img" src="assets/taro-px-fly.png" alt="空を飛ぶタロ" />
         </div>
-        <p class="tagline">スマホのアプリを作っています。</p>
-        <p class="sub">毎日のちいさな「あると便利」を、<br />かわいくて使いやすいアプリにしています。</p>
+        <p class="tagline">スマホのアプリとゲームを作っています。</p>
+        <p class="sub">毎日のちいさな『あると便利』と、ちょっとした遊びを、<br />かわいくて使いやすい形にしています。</p>
         <div class="hero-badges">
           <button class="btn-primary" data-nav="apps">アプリを見る ↓</button>
           <button class="btn-ghost" data-nav="support">サポート・お問い合わせ</button>
@@ -706,7 +711,7 @@
     <section class="block" id="support">
       <div class="sec-head reveal"><h2><svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--brand)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg>サポート<svg class="px-star" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--gold)"><path d="M10 0h4v6h6v4h4v4h-4v4h-6v6h-4v-6H4v-4H0v-4h4V6h6z"/></svg></h2><p>アプリについてのお問い合わせはこちらから</p></div>
       <div class="support-wrap reveal">
-        <img class="support-taro px-img" src="assets/taro-px-laugh.png" alt="" aria-hidden="true" />
+        <div class="support-taro-row" aria-hidden="true"><img class="support-taro px-img" src="assets/taro-px-laugh.png" alt="" /></div>
 <div class="support-card reveal">
         <p style="margin:0;color:var(--ink-soft);">不具合のご報告、ご質問、ご要望は<br />下記のメールアドレスまでお気軽にどうぞ。</p>
         <div class="mail-box">
@@ -735,6 +740,8 @@
         </details>
       </div>
       </div>
+      </div>
+      </div>
     </section>
   </div>
 
@@ -760,9 +767,9 @@
 <div class="view" id="view-privacy">
   <div class="wrap">
 <article class="legal">
-      <h2>プライバシーポリシー <img class="op-logo" src="assets/yonnanana-logo.png" alt="よんななな。" /></h2>
-      <p class="updated">最終更新日：2026年12月19日</p>
-      <p>yonnanana（以下「当方」といいます）は、当方が提供するスマートフォンアプリ（ぽちっとQR、ぺたラボ、ぺたパック、おくすり帳、おせわメモリー、yonnana days、まなるーむ、もじおこし、ほんびより。以下総称して「本アプリ」といいます）における、ユーザーの情報の取り扱いについて、以下のとおりプライバシーポリシーを定めます。</p>
+      <h2>プライバシーポリシー <img class="op-logo" src="assets/logo-mark.png" alt="THALOLAB" /></h2>
+      <p class="updated">最終更新日：2026年12月30日</p>
+      <p>THALOLAB（タロラボ）（以下「当方」といいます）は、当方が提供するスマートフォンアプリ（ぽちっとQR、ぺたラボ、ぺたパック、おくすり帳、ペット手帳、ひびシェア、まなるーむ、もじおこし、ほんびより。以下総称して「本アプリ」といいます）における、ユーザーの情報の取り扱いについて、以下のとおりプライバシーポリシーを定めます。</p>
 
       <h3>1. 取得する情報</h3>
       <p>本アプリでは、機能の提供のために次の情報を取得・保存する場合があります。</p>
@@ -812,9 +819,9 @@
 <div class="view" id="view-terms">
   <div class="wrap">
 <article class="legal">
-      <h2>利用規約 <img class="op-logo" src="assets/yonnanana-logo.png" alt="よんななな。" /></h2>
-      <p class="updated">最終更新日：2026年12月19日</p>
-      <p>この利用規約（以下「本規約」といいます）は、yonnanana（以下「当方」といいます）が提供するスマートフォンアプリ（ぽちっとQR、ぺたラボ、ぺたパック、おくすり帳、おせわメモリー、yonnana days、まなるーむ、もじおこし、ほんびより。以下総称して「本アプリ」といいます）の利用条件を定めるものです。ユーザーの皆さまには、本規約に同意のうえで本アプリをご利用いただきます。</p>
+      <h2>利用規約 <img class="op-logo" src="assets/logo-mark.png" alt="THALOLAB" /></h2>
+      <p class="updated">最終更新日：2026年12月30日</p>
+      <p>この利用規約（以下「本規約」といいます）は、THALOLAB（タロラボ）（以下「当方」といいます）が提供するスマートフォンアプリ（ぽちっとQR、ぺたラボ、ぺたパック、おくすり帳、ペット手帳、ひびシェア、まなるーむ、もじおこし、ほんびより。以下総称して「本アプリ」といいます）の利用条件を定めるものです。ユーザーの皆さまには、本規約に同意のうえで本アプリをご利用いただきます。</p>
 
       <h3>第1条（適用）</h3>
       <p>本規約は、ユーザーと当方との間の本アプリの利用に関わる一切の関係に適用されます。</p>
