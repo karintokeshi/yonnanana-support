@@ -227,7 +227,12 @@
     padding:24px;transition:transform .25s,box-shadow .25s;position:relative;
   }
   .app-card:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:0 8px 0 rgba(63,107,255,.10),var(--shadow-hover);}
-  .app-card:hover .app-icon{animation:wiggle .5s ease;}
+  .app-card:hover .app-icon-img{animation:wiggle .5s ease;}
+  .app-head{display:flex;align-items:center;gap:14px;}
+  .app-icon-img{
+    width:72px;height:72px;border-radius:20px;object-fit:cover;flex:none;
+    box-shadow:0 4px 10px rgba(29,58,150,.16),inset 0 0 0 1px rgba(29,42,77,.06);
+  }
   .app-icon{
     width:84px;height:84px;border-radius:22px;display:flex;align-items:center;justify-content:center;flex:none;
     box-shadow:inset 0 -6px 0 rgba(0,0,0,.05);
@@ -510,14 +515,7 @@
       <div class="app-grid">
         <!-- ぽちっとQR -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-orange" aria-hidden="true">
-          <svg viewBox="0 0 48 48" fill="none" stroke="#dd7e3a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="6" y="6" width="15" height="15" rx="3"/><rect x="27" y="6" width="15" height="15" rx="3"/><rect x="6" y="27" width="15" height="15" rx="3"/>
-            <path d="M28 28h4v4h-4zM38 28h4M28 38h4M36 36h6v6h-6z" fill="#dd7e3a" stroke="none"/>
-            <circle cx="13.5" cy="13.5" r="2.6" fill="#dd7e3a" stroke="none"/><circle cx="34.5" cy="13.5" r="2.6" fill="#dd7e3a" stroke="none"/><circle cx="13.5" cy="34.5" r="2.6" fill="#dd7e3a" stroke="none"/>
-          </svg>
-        </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">ぽちっとQR <span class="badge badge-live">公開中</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/pochitto-qr.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ぽちっとQR <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">写真も動画も、QRコードひとつに。画像・動画・URL・Wi-Fiなど、割となんでもQRコードにできるアプリです。</p>
           <ul class="app-points points-orange">
             <li>写真・動画・URL・文字・連絡先・Wi-Fi をQRに</li>
@@ -547,15 +545,7 @@
 
         <!-- ぺたラボ -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-pink" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="#d67f95" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="35" r="5.5"/>
-              <circle cx="12" cy="13" r="5.5"/>
-              <path d="M16.8 16.8 40 37"/>
-              <path d="M16.8 31.2 40 11"/>
-            </svg>
-          </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">ぺたラボ <span class="badge badge-live">公開中</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/peta-labo.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ぺたラボ <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">切り抜き・スタンプ画像作成。写真を切り抜いて、文字や縁取りでスタンプ画像を作れるアプリです。</p>
           <ul class="app-points points-pink">
             <li>縁取り・文字ごとの色</li>
@@ -573,10 +563,7 @@
 
         <!-- もじおこし -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-blue" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="#6883a7" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><rect x="19" y="5" width="10" height="21" rx="5"/><path d="M13.5 21.5a10.5 10.5 0 0 0 21 0"/><path d="M24 32v8"/><path d="M16.5 40h15"/></svg>
-          </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">もじおこし <span class="badge badge-live">公開中</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/mojiokoshi.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">もじおこし <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">文字起こしアプリ。録音しながらその場で文字にでき、音声は端末の中で処理して外に送りません。</p>
           <ul class="app-points points-blue">
             <li>録音しながら、その場で文字起こし</li>
@@ -598,10 +585,7 @@
 
         <!-- ペット手帳 -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-purple" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="#957bb5"><path d="M24 40S7 29.6 7 17.9C7 11.7 11.6 8 16.7 8c3 0 5.8 1.6 7.3 4 1.5-2.4 4.3-4 7.3-4C36.4 8 41 11.7 41 17.9 41 29.6 24 40 24 40Z"/></svg>
-          </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">ペット手帳 <span class="badge badge-live">公開中</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/pet-techo.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ペット手帳 <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">毎日のお世話を記録して、あとから振り返れるようにするアプリです。大切な日々の記録を、思い出として残せます。</p>
           <ul class="app-points points-purple">
             <li>お世話の記録をかんたんに残せる</li>
@@ -622,15 +606,7 @@
 
         <!-- ぺたパック -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-green" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="#6f9a6c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M24 5 42 13v22L24 43 6 35V13z"/>
-              <path d="M6 13l18 8 18-8"/>
-              <path d="M24 21v22"/>
-              <path d="M15.5 9.2l18 8"/>
-            </svg>
-          </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">ぺたパック <span class="badge badge-live">公開中</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/peta-pack.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ぺたパック <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">作ったスタンプ画像をセットにまとめて、申請用のサイズにそろえてZIPで保存。スタンプ作りの整理がこれひとつで。</p>
           <ul class="app-points points-green">
             <li>画像をまとめて取り込み、フォルダで管理</li>
@@ -649,14 +625,7 @@
 
         <!-- おくすり帳 -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-green" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="#6f9a6c" stroke-width="3.4" stroke-linecap="round">
-              <rect x="8" y="17" width="32" height="15" rx="7.5" transform="rotate(-38 24 24)"/>
-              <path d="M19 13.5 29.5 29" />
-              <path d="M36 8v7M32.5 11.5h7" stroke="#e79fb0"/>
-            </svg>
-          </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">おくすり帳 <span class="badge badge-live">公開中</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/okusuri.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">おくすり帳 <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">体調・服薬ログ。お薬、通院、睡眠、1日の流れや体調を、まとめて記録できるアプリです。</p>
           <ul class="app-points points-green">
             <li>服薬・通院・睡眠・体調をひとつに記録</li>
@@ -677,15 +646,7 @@
 
         <!-- ほんびより -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-orange" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="#dd7e3a" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M11 42V15a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v27"/>
-              <path d="M23 42V10a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3v32"/>
-              <path d="M35 42V19a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v23"/>
-              <path d="M6 42h36"/>
-            </svg>
-          </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">ほんびより <span class="badge badge-live">公開中</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/honbiyori.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ほんびより <span class="badge badge-live">公開中</span></h3></div>
           <p class="app-desc">読んだ本の背表紙が本棚に並ぶ、読書記録アプリです。今読んでいる本は表紙を見せて並べられます。</p>
           <ul class="app-points points-orange">
             <li>本の背表紙が並ぶ本棚で、読んだ本をコレクション</li>
@@ -706,15 +667,7 @@
       <div class="app-grid">
         <!-- ひびシェア -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-blue" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="#6883a7" stroke-width="3.4" stroke-linecap="round">
-              <rect x="7" y="10" width="34" height="31" rx="5"/>
-              <path d="M7 20h34M15 6v8M33 6v8"/>
-              <circle cx="16" cy="27" r="1.8" fill="#6883a7"/><circle cx="24" cy="27" r="1.8" fill="#6883a7"/><circle cx="32" cy="27" r="1.8" fill="#e79fb0" stroke="#e79fb0"/>
-              <circle cx="16" cy="34" r="1.8" fill="#6883a7"/><circle cx="24" cy="34" r="1.8" fill="#6883a7"/>
-            </svg>
-          </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">ひびシェア <span style="font-size:.82rem;color:var(--ink-soft);font-weight:700;">カレンダー</span> <span class="badge badge-soon">近日公開</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/hibi-share.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">ひびシェア <span style="font-size:.82rem;color:var(--ink-soft);font-weight:700;">カレンダー</span> <span class="badge badge-soon">近日公開</span></h3></div>
           <p class="app-desc">カレンダーを中心に、日記・ごはん・買い物・シフト・習慣まで一緒に記録できるアプリです。入り口はシンプルなカレンダーとして使えます。</p>
           <ul class="app-points points-blue">
             <li>年・月・週・日表示、繰り返し予定、通知、検索、祝日</li>
@@ -730,14 +683,7 @@
 
         <!-- まなるーむ -->
         <article class="app-card reveal">
-          <div class="app-icon small icon-pink" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" stroke="#d67f95" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M10 9h13a5 5 0 0 1 5 5v25a5 5 0 0 0-5-5H10z"/><path d="M38 9H25a5 5 0 0 0-5 5v25a5 5 0 0 1 5-5h13z" transform="translate(4 0) scale(-1 1) translate(-52 0)"/>
-              <path d="M24 14v26" />
-              <path d="M31 20l1.7 3.4 3.8.6-2.7 2.7.6 3.8-3.4-1.8-3.4 1.8.6-3.8-2.7-2.7 3.8-.6z" fill="#e79fb0" stroke="none" transform="scale(.62) translate(18 14)"/>
-            </svg>
-          </div>
-          <h3 class="app-name app-name-sm" style="margin-top:14px;">まなるーむ <span class="badge badge-soon">近日公開</span></h3>
+          <div class="app-head"><img class="app-icon-img" src="assets/icons/manaroom.png" alt="" aria-hidden="true" /><h3 class="app-name app-name-sm">まなるーむ <span class="badge badge-soon">近日公開</span></h3></div>
           <p class="app-desc">自分の部屋でキャラクターと一緒に、楽しく学びを続けるためのアプリです。集中タイマーとお部屋づくりで、毎日の勉強を応援します。</p>
           <ul class="app-points points-pink">
             <li>集中タイマーで勉強に集中</li>
@@ -785,6 +731,8 @@
           <summary>購入したPremiumが反映されません</summary>
           <div class="faq-body">アプリ内の「購入を復元」ボタンをお試しください。それでも反映されない場合は、購入時のApple IDをご確認のうえ、サポートまでご連絡ください。</div>
         </details>
+      </div>
+      </div>
       </div>
       </div>
       </div>
